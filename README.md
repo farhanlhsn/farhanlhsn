@@ -33,6 +33,7 @@ Most of my side projects start the same way: a device I own doesn't work properl
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**hpdrive**](https://github.com/farhanlhsn/hpdrive) | Mounts an Android phone in macOS Finder over USB (MTP). No adb, no macFUSE. | Swift |
+| [**usb-e-marker**](https://github.com/farhanlhsn/usb-e-marker) | Reads the e-marker chip in USB-C cables on Apple Silicon Macs and tells you whether the cable, charger or device is holding back charging power or data speed. My fork rewrites the decoder to follow the USB-PD spec and adds live link speeds and active-cable decoding. | Python |
 | [**trcc-linux**](https://github.com/farhanlhsn/trcc-linux) | Linux port of Thermalright TRCC for coolers with a digital LED display: background daemon plus a GUI. | Python · PySide6 |
 | [**homelab-audiohub**](https://github.com/farhanlhsn/homelab-audiohub) | Home audio hub that routes Bluetooth, AirPlay 2 and DLNA into one Bluetooth speaker, with a dashboard that maps the signal path. | Python · JS |
 | [**earfun-studio**](https://github.com/farhanlhsn/earfun-studio) | Desktop controller for EarFun Air Pro 4 earbuds over BLE. My fork adds macOS support, an English UI and a visual redesign. | Rust · egui |
