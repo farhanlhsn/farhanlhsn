@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://farhanlhsn.web.id"><img src="https://img.shields.io/badge/farhanlhsn.web.id-e5484d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://farhanlhsn.cloud"><img src="https://img.shields.io/badge/farhanlhsn.cloud-e5484d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/mfarhanalhasan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=farhanlhsn&color=e5484d&style=for-the-badge&label=profile+views" alt="Profile views" />
 </p>
 
@@ -20,6 +21,12 @@
 Informatics student at **Telkom University**, Bandung. I like building software that talks to real hardware: Bluetooth audio, USB devices, cooler displays, edge cameras. I also do applied ML research on biomedical signals.
 
 Most of my side projects start the same way: a device I own doesn't work properly on the OS I use, so I write the missing piece.
+
+### 🔬 Currently working on
+
+- **Undergraduate thesis:** screening for atrial septal defect (ASD) from ECGs, including a pipeline that digitises paper ECG scans into signals.
+- **Research:** uncertainty quantification with conformal prediction, applied to pediatric ECGs with missing modalities and to building thermal loads.
+- **Tinkering:** making more of my gadgets work properly on macOS and Linux.
 
 ### 🔧 Hardware & systems
 
@@ -50,6 +57,13 @@ Most of my side projects start the same way: a device I own doesn't work properl
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D contribution graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=farhanlhsn&theme=dark&hide_border=true&background=0D1117&ring=E5484D&fire=E5484D&currStreakLabel=E5484D" />
     <img src="https://streak-stats.demolab.com?user=farhanlhsn&hide_border=true&ring=E5484D&fire=E5484D&currStreakLabel=E5484D" alt="GitHub streak" />
   </picture>
@@ -60,6 +74,10 @@ Most of my side projects start the same way: a device I own doesn't work properl
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farhanlhsn/farhanlhsn/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/farhanlhsn/farhanlhsn/output/github-snake.svg" alt="Snake eating my contribution graph" />
   </picture>
+</p>
+
+<p align="center">
+  <sub><i>"It works on my machine" is where I start, not where I stop.</i></sub>
 </p>
 
 <p align="center">
